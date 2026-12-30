@@ -27,7 +27,7 @@ Computer Science Graduate | AI & Machine Learning Enthusiast
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,sql,html,css,c" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,c" />
 </p>
 
 ### AI, Machine Learning & Data Science
@@ -91,15 +91,6 @@ A computer vision project focused on detecting and tracking vehicles in video fo
 Exploration and analysis of London crime data using relational database techniques.
 
 🔗 [Explore my repositories](https://github.com/mahgullkhan13?tab=repositories)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahgullkhan13&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahgullkhan13&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 ---
 
