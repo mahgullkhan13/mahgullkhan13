@@ -12,18 +12,19 @@ Computer Science Graduate | AI & Machine Learning Enthusiast
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Computer Science graduate from the **University of London**.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Deep Learning.
-- 🧠 Exploring Large Language Models, RAG and AI Agents.
-- 💻 Experienced in Python, JavaScript, SQL and software development.
-- 🚀 Passionate about building practical AI applications and solving real-world problems.
-- 📚 Always learning and exploring new technologies.
+-  Computer Science graduate from the University of London, with academic direction from Goldsmiths.
+-  Passionate about Software Engineering, Artificial Intelligence, Data Science and emerging technologies.
+-  Hands-on experience in software development, machine learning, full-stack development, database systems and data analytics.
+-  Exploring intelligent systems, Large Language Models, RAG, AI Agents and automation.
+-  Strong foundation in Object-Oriented Programming, algorithms, data structures and computational problem-solving.
+-  Interested in open-source development, cloud computing and scalable software solutions.
+-  Driven by curiosity, continuous learning and building technology that solves real-world problems.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Programming Languages
 <p>
@@ -52,7 +53,7 @@ Computer Science Graduate | AI & Machine Learning Enthusiast
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. AI Disaster Response Coordinator
 **Multimodal AI | NLP | Computer Vision | LLMs**
@@ -94,19 +95,18 @@ Exploration and analysis of London crime data using relational database techniqu
 
 ---
 
-## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/mahgull-asif-khan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/mahgullkhan13">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
+## Connect With Me
+
+<p>
+  <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="25" width="25" />
+  <a href="https://www.linkedin.com/in/mahgull-asif-khan/">LinkedIn</a>
+</p>
+
+<p>
+  <img align="center" src="https://skillicons.dev/icons?i=gmail" height="25" width="25" />
+  <a href="mailto:mahgull.khan13@gmail.com">mahgull.khan13@gmail.com</a>
 </p>
 
 ---
 
-<p align="center">
-  <i>Building, learning and improving one project at a time.</i>
-</p>
