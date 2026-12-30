@@ -110,3 +110,8 @@ Exploration and analysis of London crime data using relational database techniqu
 
 ---
 
+## Let's Connect! 🤝
+
+I'm always looking to expand my knowledge, take on new challenges and contribute to meaningful projects.
+
+Feel free to reach out to discuss technology, software development, research, open-source projects or collaboration opportunities.
